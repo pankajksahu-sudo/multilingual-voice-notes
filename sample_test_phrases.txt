@@ -1,0 +1,50 @@
+Sample phrases for testing Multilingual Voice Notes for Travelers
+====================================================================
+Copy any line below into the "Enter your phrase" box in the app.
+Suggested target languages to try are noted next to each phrase.
+
+--- Basic traveler phrases (source: English, auto-detect works fine) ---
+
+1. Where is the nearest train station?
+   Try target: Hindi, French, Japanese
+
+2. Can you help me, please? I am lost.
+   Try target: Spanish, German
+
+3. How much does this cost?
+   Try target: Italian, Korean
+
+4. I would like to order a coffee and a sandwich, please.
+   Try target: Portuguese, Chinese (Simplified)
+
+5. What time does the museum open tomorrow?
+   Try target: Arabic, Russian
+
+6. Excuse me, is this seat taken?
+   Try target: Dutch, Turkish
+
+7. Thank you very much for your help today.
+   Try target: Vietnamese, Indonesian
+
+--- Longer phrase (tests multi-sentence translation) ---
+
+8. Hello, my name is Pankaj. I am traveling from India and I need
+   directions to the nearest pharmacy. Could you please help me?
+   Try target: French, Bengali
+
+--- Non-English source (tests auto-detect + manual source override) ---
+
+9. Namaste, aap kaise hain? Mujhe station tak jaana hai.
+   (Hindi/Hinglish) Try source: Auto-detect, target: English
+
+10. Bonjour, je cherche un bon restaurant pas trop cher.
+    (French) Try source: French, target: Tamil
+
+--- Edge cases to verify error handling ---
+
+11. (Leave the text box empty and click "Translate & Speak")
+    Expected: app shows a warning, no API calls made.
+
+12. !!! @@@ ### $$$
+    Expected: Gemini should still return something reasonable, or
+    a graceful error if it can't translate symbols meaningfully.
